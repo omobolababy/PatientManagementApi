@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "S2cyFbKNY9L7pTCDACElLw7oSW79P857l32bQMsK5JA=",
+  "Source": "Patient_Magement_Api",
+  "BasePath": "_content/Patient_Magement_Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
